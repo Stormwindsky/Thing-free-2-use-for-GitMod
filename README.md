@@ -1,1 +1,1 @@
-# Thing-free-2-use-for-GitMod
+# Thing free 2 use for GitMod
